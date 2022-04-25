@@ -11,16 +11,35 @@ KyoproLibrary
 
 
 データ構造
+[[cumsum1d （1次元累積和）]]
+
+[[cumsum2d （2次元累積和）]]
+
+[[Trie]]
+
 
 グラフ
+
+[[dijkstra （ダイクストラ法）]]
 
 木
 
 数学
 
-[[Combinatorics （組み合わせの数え上げライブラリ）]]	
+[[Combinatorics （組み合わせの数え上げライブラリ）]]
+
+[[CountPrime （n以下の素数の個数を数える）]]	
 
 畳み込み
 
 文字列
 
+[[manacher （回文）]]
+
+その他アルゴリズム
+
+[[尺取り法]]
+
+[[座圧]]
+
+[[Mo]]
