@@ -11,6 +11,7 @@ KyoproLibrary
 
 
 データ構造
+
 [[cumsum1d （1次元累積和）]]
 
 [[cumsum2d （2次元累積和）]]
