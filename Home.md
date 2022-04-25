@@ -5,4 +5,4 @@ KyoproLibrary
 
 一覧
 
-[[Combinatonics | Combinatorics （組み合わせの数え上げライブラリ）]]	
+[[Combinatorics （組み合わせの数え上げライブラリ）]]	
