@@ -31,5 +31,7 @@ A は配列 A = (A_0, A_1, ... , A_{N - 1}) です。Aの各要素に対し加�
 A_i を出力します。
 
 ## verified with:
+Library Checker: Static Range Sum
+https://judge.yosupo.jp/submission/87410
 
-https://atcoder.jp/contests/abc179/submissions/31164873
+余談ですが、これのクエリ数のところをNにしたまま大量にWAを出してしまい、泣きました。
