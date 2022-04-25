@@ -34,4 +34,4 @@ A_i を出力します。
 Library Checker: Static Range Sum
 https://judge.yosupo.jp/submission/87410
 
-余談ですが、これのクエリ数のところをNにしたまま大量にWAを出してしまい、泣きました。
+余談ですが、これのクエリ数のところをNにしたままであることに気づかず、大量にWAを出してしまい泣きました。
