@@ -24,9 +24,9 @@ wordsizeはビット数の最大値です。辞書順比較をするために、
 
 集合から値 x を削除します。集合内に x がないときは何もしません。
 
-## conteins
+## contains
 
-> T.conteins(x) -> bool
+> T.contains(x) -> bool
 
 集合に x が含まれるなら True 、含まれないなら False を返します。
 
