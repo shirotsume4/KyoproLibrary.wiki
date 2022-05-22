@@ -19,9 +19,9 @@ s は始点の頂点番号、graphは隣接リストで与えられるグラフ�
 
 計算量は頂点数 N 、辺の本数を M とすると O ((N + M) log N) です。
 
-## rest
+## DijkstraRest
 
-> path = rest(t, bef)
+> path =  DijkstraRest(t, bef)
 
 経路の復元を行う関数です。
 
