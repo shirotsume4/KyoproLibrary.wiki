@@ -87,6 +87,7 @@ A の rank です。
 A の各要素を、行ごとに改行区切り、各行の要素ごとに空白区切りで出力します。
 
 # verify
+全部 Library Checker です。
 
 [Determinant of Matrix](https://judge.yosupo.jp/problem/matrix_det) : https://judge.yosupo.jp/submission/87800
 
