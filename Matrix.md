@@ -86,3 +86,11 @@ A の rank です。
 
 A の各要素を、行ごとに改行区切り、各行の要素ごとに空白区切りで出力します。
 
+# verify
+
+[Determinant of Matrix](https://judge.yosupo.jp/problem/matrix_det) : https://judge.yosupo.jp/submission/87800
+
+[System of Linear Equations](https://judge.yosupo.jp/problem/system_of_linear_equations) : https://judge.yosupo.jp/submission/87798
+
+[Inverse Matrix](https://judge.yosupo.jp/problem/inverse_matrix) : https://judge.yosupo.jp/submission/87799
+
