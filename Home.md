@@ -31,6 +31,8 @@ KyoproLibrary
 
 [[CountPrime （n以下の素数の個数を数える）]]	
 
+[[ Matrix ]]
+
 畳み込み
 
 文字列
