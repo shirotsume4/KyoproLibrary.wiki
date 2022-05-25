@@ -16,8 +16,8 @@ MOD はあらかじめ決められた <strong>素数</strong> です。
 n_C_k % MOD を返します。
 
 ### 制約
--10^18 <= n < maxi\
--10^18 <= k < maxi
+0 <= n < maxi\
+0 <= k < maxi
 
 ## perm
 >def perm(self, n, k) -> int:\
@@ -26,8 +26,8 @@ n_C_k % MOD を返します。
 n_P_k % MOD を返します。
 
 ### 制約
--10^18 <= n < maxi\
--10^18 <= k < maxi
+0 <= n < maxi\
+0 <= k < maxi
 
 ## homop
 >def homop(self, n, k) -> int:\
@@ -36,10 +36,10 @@ n_P_k % MOD を返します。
 n_H_k % MOD を返します。 homop(0, 0) = 1 としています。
 
 ### 制約
--10^18 <= n < maxi\
--10^18 <= k < maxi
+0 <= n < maxi\
+0 <= k < maxi
 
--10^18 <= n + k - 1 < maxi
+0 <= n + k - 1 < maxi
 
 ## factorial
 > hoge.factorial(n)
