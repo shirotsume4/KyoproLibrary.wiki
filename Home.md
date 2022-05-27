@@ -1,5 +1,5 @@
 KyoproLibrary
-競プロ用のPythonライブラリです。 基本的に入力は全て $$ 0-origin $$ です。
+競プロ用のPythonライブラリです。 基本的に入力は全て 0-origin です。
 
 ここにないものでは、shakayami さんのhttps://github.com/shakayami/ACL-for-python/wiki  (ACL for Python) を主に使っています。いつもありがとうございます
 
